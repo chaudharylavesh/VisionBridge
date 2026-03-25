@@ -50,17 +50,17 @@ Subscribe to Bot Events: message.channels.
 
 Add OAuth Scopes: chat:write, files:read, and channels:history.
 
-🖥️ Usage
+## 🖥️ Usage
 Run the bot locally:
 
 Bash
 python app.py
 Simply upload an image to a Slack channel and invite the bot (/invite @VisionBridge). Click the generated buttons to receive AI-powered accessibility support.
 
-🤝 Contributing
+## 🤝 Contributing
 We welcome contributions! Whether it's fixing bugs, improving AI prompts, or adding new accessibility features (like Audio/TTS), feel free to open a Pull Request.
 
-📄 License
+## 📄 License
 This project is licensed under the MIT License. Feel free to use, modify, and distribute it to make the world more accessible.
 
 Built with ❤️ for a more inclusive future.
